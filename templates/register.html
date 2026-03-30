@@ -1,0 +1,20 @@
+{% extends 'basic.html'%}
+
+{% block head %}Register{% endblock %}
+
+{% block data %}
+
+<h1>Student Registration</h1>
+
+<form action="" method="post">
+    {{form.hidden_tag()}}
+    {{form.name.label}}{{form.name}}
+    <br>
+    {{form.email.label}}{{form.email}}
+    <br>
+    {{form.course.label}}{{form.course}}
+    <br>
+    <input type="submit" value="Register Student" class="btn btn-success" />
+</form>
+
+{% endblock %}
